@@ -1,21 +1,14 @@
-/*
- * Savory Bites Restaurant - Online Menu
- * Main Stylesheet
- * Author: Restaurant Menu Project
- * Description: Responsive CSS for restaurant online ordering system
- */
 
-/* ==================== CSS VARIABLES ==================== */
 :root {
-    /* Color Palette - Warm, appetizing colors */
-    --primary-color: #e67e22;        /* Orange - appetizing */
-    --primary-dark: #d35400;         /* Darker orange */
-    --secondary-color: #27ae60;      /* Green - fresh */
-    --accent-color: #c0392b;         /* Red - urgency */
-    --dark-color: #2c3e50;           /* Dark blue-gray */
-    --light-color: #ecf0f1;          /* Light gray */
+   
+    --primary-color: #e67e22;        
+    --primary-dark: #d35400;         
+    --secondary-color: #27ae60;      
+    --accent-color: #c0392b;         
+    --dark-color: #2c3e50;           
+    --light-color: #ecf0f1;          
     --white: #ffffff;
-    --cream: #fdf6e3;                /* Cream background */
+    --cream: #fdf6e3;                
     --shadow: rgba(0, 0, 0, 0.15);
     --shadow-hover: rgba(0, 0, 0, 0.25);
     
