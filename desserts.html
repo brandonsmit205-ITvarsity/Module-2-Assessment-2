@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Savory Bites Restaurant - Online Menu
+        Desserts Category Page
+        Description: Displays all dessert items
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delicious desserts at Savory Bites Restaurant">
+    <title>Desserts - Savory Bites</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Savory Bites</h1>
+                    <span>Delicious Food Delivered</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="starters.html"><i class="fas fa-drumstick-bite"></i> Starters</a></li>
+                    <li><a href="meals.html"><i class="fas fa-hamburger"></i> Meals</a></li>
+                    <li><a href="desserts.html" class="active"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+                    <li><a href="drinks.html"><i class="fas fa-glass-martini-alt"></i> Drinks</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Back Link -->
+        <a href="index.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Categories
+        </a>
+
+        <!-- Page Title -->
+        <h2 class="section-title"><i class="fas fa-ice-cream"></i> Desserts</h2>
+        <p class="text-center mb-3" style="color: #666;">Indulge in our sweet and decadent treats</p>
+
+        <!-- Desserts Grid -->
+        <div class="menu-grid">
+            <!-- Dessert 1: Chocolate Lava Cake -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop" alt="Chocolate Lava Cake">
+                <div class="menu-item-content">
+                    <h3>Chocolate Lava Cake</h3>
+                    <p class="menu-item-description">Warm chocolate cake with a molten center that flows with rich, creamy chocolate. Served with vanilla ice cream.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$9.99</span>
+                            <span class="serving-size"><i class="fas fa-user"></i> Single Serving</span>
+                        </div>
+                        <a href="lava-cake.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dessert 2: New York Cheesecake -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1524351199678-941a58a3df26?w=400&h=300&fit=crop" alt="New York Cheesecake">
+                <div class="menu-item-content">
+                    <h3>New York Cheesecake</h3>
+                    <p class="menu-item-description">Creamy, rich cheesecake on a graham cracker crust. Topped with fresh strawberry compote and whipped cream.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$8.99</span>
+                            <span class="serving-size"><i class="fas fa-user"></i> Single Serving</span>
+                        </div>
+                        <a href="cheesecake.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dessert 3: Tiramisu -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" alt="Classic Tiramisu">
+                <div class="menu-item-content">
+                    <h3>Classic Tiramisu</h3>
+                    <p class="menu-item-description">Italian classic with layers of coffee-soaked ladyfingers and mascarpone cream, dusted with cocoa powder.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$10.99</span>
+                            <span class="serving-size"><i class="fas fa-user"></i> Single Serving</span>
+                        </div>
+                        <a href="tiramisu.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dessert 4: Apple Pie -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400&h=300&fit=crop" alt="Apple Pie">
+                <div class="menu-item-content">
+                    <h3>Homemade Apple Pie</h3>
+                    <p class="menu-item-description">Warm apple pie with a flaky golden crust, filled with cinnamon-spiced apples. Served with vanilla ice cream.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$7.99</span>
+                            <span class="serving-size"><i class="fas fa-user"></i> Single Serving</span>
+                        </div>
+                        <a href="apple-pie.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4><i class="fas fa-utensils"></i> Savory Bites</h4>
+                <p>Bringing delicious food to your doorstep since 2020.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="starters.html">Starters</a></p>
+                <p><a href="meals.html">Main Meals</a></p>
+                <p><a href="desserts.html">Desserts</a></p>
+                <p><a href="drinks.html">Drinks</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Food City</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> order@savorybites.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Savory Bites Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Savory Bites Restaurant - Online Menu
+        Drinks Category Page
+        Description: Displays all beverage items
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Refreshing drinks at Savory Bites Restaurant">
+    <title>Drinks - Savory Bites</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Savory Bites</h1>
+                    <span>Delicious Food Delivered</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="starters.html"><i class="fas fa-drumstick-bite"></i> Starters</a></li>
+                    <li><a href="meals.html"><i class="fas fa-hamburger"></i> Meals</a></li>
+                    <li><a href="desserts.html"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+                    <li><a href="drinks.html" class="active"><i class="fas fa-glass-martini-alt"></i> Drinks</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Back Link -->
+        <a href="index.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Categories
+        </a>
+
+        <!-- Page Title -->
+        <h2 class="section-title"><i class="fas fa-glass-martini-alt"></i> Drinks</h2>
+        <p class="text-center mb-3" style="color: #666;">Refreshing beverages to complement your meal</p>
+
+        <!-- Drinks Grid -->
+        <div class="menu-grid">
+            <!-- Drink 1: Fresh Lemonade -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop" alt="Fresh Lemonade">
+                <div class="menu-item-content">
+                    <h3>Fresh Lemonade</h3>
+                    <p class="menu-item-description">Hand-squeezed lemons with pure cane sugar and sparkling water. Served ice cold with fresh mint.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$4.99</span>
+                            <span class="serving-size"><i class="fas fa-glass-whiskey"></i> 16 oz</span>
+                        </div>
+                        <a href="lemonade.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drink 2: Iced Caramel Latte -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Iced Caramel Latte">
+                <div class="menu-item-content">
+                    <h3>Iced Caramel Latte</h3>
+                    <p class="menu-item-description">Rich espresso with creamy milk, caramel syrup, and ice. Topped with whipped cream and caramel drizzle.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$5.99</span>
+                            <span class="serving-size"><i class="fas fa-glass-whiskey"></i> 12 oz</span>
+                        </div>
+                        <a href="latte.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drink 3: Berry Smoothie -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400&h=300&fit=crop" alt="Berry Smoothie">
+                <div class="menu-item-content">
+                    <h3>Berry Blast Smoothie</h3>
+                    <p class="menu-item-description">A refreshing blend of strawberries, blueberries, raspberries, banana, and Greek yogurt. No added sugar.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$6.99</span>
+                            <span class="serving-size"><i class="fas fa-glass-whiskey"></i> 20 oz</span>
+                        </div>
+                        <a href="smoothie.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drink 4: Craft Soda -->
+            <div class="menu-item-card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&h=300&fit=crop" alt="Craft Root Beer">
+                <div class="menu-item-content">
+                    <h3>Craft Root Beer</h3>
+                    <p class="menu-item-description">Small-batch root beer with hints of vanilla, wintergreen, and sassafras. Served in a frosted mug.</p>
+                    <div class="menu-item-footer">
+                        <div>
+                            <span class="price">$3.99</span>
+                            <span class="serving-size"><i class="fas fa-glass-whiskey"></i> 16 oz</span>
+                        </div>
+                        <a href="rootbeer.html" class="order-btn">
+                            <i class="fas fa-plus"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4><i class="fas fa-utensils"></i> Savory Bites</h4>
+                <p>Bringing delicious food to your doorstep since 2020.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="starters.html">Starters</a></p>
+                <p><a href="meals.html">Main Meals</a></p>
+                <p><a href="desserts.html">Desserts</a></p>
+                <p><a href="drinks.html">Drinks</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Food City</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> order@savorybites.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Savory Bites Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

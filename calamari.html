@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Savory Bites Restaurant - Online Menu
+        Item Detail Page: Crispy Calamari
+        Description: Detailed ordering page for Crispy Calamari
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order Crispy Calamari from Savory Bites Restaurant">
+    <title>Crispy Calamari - Savory Bites</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="../../css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="../../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Savory Bites</h1>
+                    <span>Delicious Food Delivered</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="../../index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="../starters.html"><i class="fas fa-drumstick-bite"></i> Starters</a></li>
+                    <li><a href="../meals.html"><i class="fas fa-hamburger"></i> Meals</a></li>
+                    <li><a href="../desserts.html"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+                    <li><a href="../drinks.html"><i class="fas fa-glass-martini-alt"></i> Drinks</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Back Link -->
+        <a href="../starters.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Starters
+        </a>
+
+        <!-- Item Detail Container -->
+        <div class="item-detail-container">
+            <!-- Image Section -->
+            <div class="item-image-section">
+                <img src="https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=600&h=500&fit=crop" alt="Crispy Calamari">
+            </div>
+
+            <!-- Info Section -->
+            <div class="item-info-section">
+                <h2>Crispy Calamari</h2>
+                
+                <div class="item-meta">
+                    <span class="price-tag"><i class="fas fa-tag"></i> $12.99</span>
+                    <span><i class="fas fa-users"></i> Serves 2</span>
+                    <span><i class="fas fa-clock"></i> 15-20 min</span>
+                </div>
+
+                <p class="item-description">
+                    Indulge in our signature Crispy Calamari, a perfect starter to begin your culinary journey. 
+                    We use only the freshest, sustainably sourced calamari, cut into tender rings and lightly 
+                    coated in our secret seasoned batter. Each ring is fried to golden perfection, creating a 
+                    delightful crunch that gives way to tender, succulent seafood inside. Served with our 
+                    house-made zesty lemon aioli for the perfect tangy complement. Garnished with fresh lemon 
+                    wedges and a sprinkle of parsley.
+                </p>
+
+                <!-- Extras Section -->
+                <div class="extras-section">
+                    <h3><i class="fas fa-plus-circle"></i> Add Extras</h3>
+                    <ul class="extras-list">
+                        <li>
+                            <input type="checkbox" id="extra-sauce" name="extras" value="extra-sauce">
+                            <label for="extra-sauce">
+                                Extra Lemon Aioli
+                                <span class="extra-price">+$1.50</span>
+                            </label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="marinara" name="extras" value="marinara">
+                            <label for="marinara">
+                                Marinara Dipping Sauce
+                                <span class="extra-price">+$1.50</span>
+                            </label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="side-salad" name="extras" value="side-salad">
+                            <label for="side-salad">
+                                Side Garden Salad
+                                <span class="extra-price">+$4.99</span>
+                            </label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="garlic-bread" name="extras" value="garlic-bread">
+                            <label for="garlic-bread">
+                                Garlic Bread Sticks
+                                <span class="extra-price">+$3.99</span>
+                            </label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="lemon-wedges" name="extras" value="lemon-wedges">
+                            <label for="lemon-wedges">
+                                Extra Lemon Wedges
+                                <span class="extra-price">+$0.50</span>
+                            </label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="parmesan" name="extras" value="parmesan">
+                            <label for="parmesan">
+                                Grated Parmesan Cheese
+                                <span class="extra-price">+$0.75</span>
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Notes Section -->
+                <div class="notes-section">
+                    <h3><i class="fas fa-edit"></i> Special Requests</h3>
+                    <textarea name="notes" placeholder="Add any special instructions here (e.g., extra crispy, light seasoning, allergies, etc.)"></textarea>
+                </div>
+
+                <!-- Place Order Button -->
+                <a href="thank-you.html" class="place-order-btn">
+                    <i class="fas fa-shopping-bag"></i> Place Order
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4><i class="fas fa-utensils"></i> Savory Bites</h4>
+                <p>Bringing delicious food to your doorstep since 2020.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="../../index.html">Home</a></p>
+                <p><a href="../starters.html">Starters</a></p>
+                <p><a href="../meals.html">Main Meals</a></p>
+                <p><a href="../desserts.html">Desserts</a></p>
+                <p><a href="../drinks.html">Drinks</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Food City</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> order@savorybites.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Savory Bites Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

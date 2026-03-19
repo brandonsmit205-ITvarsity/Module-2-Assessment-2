@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Savory Bites Restaurant - Online Menu
+        Homepage
+        Description: Main landing page displaying food categories
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Savory Bites Restaurant - Order delicious food online. Browse our menu of starters, main courses, desserts, and drinks.">
+    <title>Savory Bites - Online Menu</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Savory Bites</h1>
+                    <span>Delicious Food Delivered</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="starters.html"><i class="fas fa-drumstick-bite"></i> Starters</a></li>
+                    <li><a href="meals.html"><i class="fas fa-hamburger"></i> Meals</a></li>
+                    <li><a href="desserts.html"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+                    <li><a href="drinks.html"><i class="fas fa-glass-martini-alt"></i> Drinks</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Welcome to Savory Bites</h2>
+            <p>Experience culinary excellence from the comfort of your home. Browse our menu and order your favorite dishes for delivery!</p>
+        </section>
+
+        <!-- Categories Section -->
+        <section>
+            <h2 class="section-title">Choose Your Category</h2>
+            
+            <div class="category-grid">
+                <!-- Starters Category -->
+                <a href="starters.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&h=300&fit=crop" alt="Delicious Starters">
+                    <div class="category-card-content">
+                        <h3><i class="fas fa-drumstick-bite"></i> Starters</h3>
+                        <p>Begin your culinary journey with our mouth-watering appetizers</p>
+                        <span class="item-count">4 Items</span>
+                    </div>
+                </a>
+
+                <!-- Main Meals Category -->
+                <a href="meals.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop" alt="Main Meals">
+                    <div class="category-card-content">
+                        <h3><i class="fas fa-hamburger"></i> Main Meals</h3>
+                        <p>Hearty and satisfying dishes crafted by our expert chefs</p>
+                        <span class="item-count">4 Items</span>
+                    </div>
+                </a>
+
+                <!-- Desserts Category -->
+                <a href="desserts.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=300&fit=crop" alt="Sweet Desserts">
+                    <div class="category-card-content">
+                        <h3><i class="fas fa-ice-cream"></i> Desserts</h3>
+                        <p>Indulge in our decadent sweet treats and desserts</p>
+                        <span class="item-count">4 Items</span>
+                    </div>
+                </a>
+
+                <!-- Drinks Category -->
+                <a href="drinks.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Refreshing Drinks">
+                    <div class="category-card-content">
+                        <h3><i class="fas fa-glass-martini-alt"></i> Drinks</h3>
+                        <p>Quench your thirst with our refreshing beverages</p>
+                        <span class="item-count">4 Items</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section style="margin-top: 3rem; text-align: center;">
+            <h2 class="section-title">Why Choose Savory Bites?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div style="padding: 1.5rem;">
+                    <i class="fas fa-clock" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh food delivered to your doorstep in 30 minutes</p>
+                </div>
+                <div style="padding: 1.5rem;">
+                    <i class="fas fa-star" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3>Quality Ingredients</h3>
+                    <p>Only the freshest ingredients sourced from local suppliers</p>
+                </div>
+                <div style="padding: 1.5rem;">
+                    <i class="fas fa-heart" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3>Made with Love</h3>
+                    <p>Every dish is prepared with passion and attention to detail</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4><i class="fas fa-utensils"></i> Savory Bites</h4>
+                <p>Bringing delicious food to your doorstep since 2020. Experience the taste of excellence with every bite.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="starters.html">Starters</a></p>
+                <p><a href="meals.html">Main Meals</a></p>
+                <p><a href="desserts.html">Desserts</a></p>
+                <p><a href="drinks.html">Drinks</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Food City</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> order@savorybites.com</p>
+                <p><i class="fas fa-clock"></i> Open Daily: 11AM - 10PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Savory Bites Restaurant. All rights reserved. | Made with <i class="fas fa-heart" style="color: var(--accent-color);"></i> and good food</p>
+        </div>
+    </footer>
+</body>
+</html>
